@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Test Note",
+    "content": "This is just a test.",
+    "timestamp": "2025-08-08T11:49:05.925607"
+  },
+  {
+    "id": 2,
+    "title": "KT Session notes",
+    "content": "Save KT session contents",
+    "timestamp": "2025-08-08T12:00:56.111333"
+  },
+  {
+    "id": 3,
+    "title": "Meeting Notes",
+    "content": "Discuss quarterly goals.",
+    "timestamp": "2025-08-08T11:51:33.653612"
+  }
+]
